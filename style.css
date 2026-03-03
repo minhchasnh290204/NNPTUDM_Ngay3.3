@@ -1,0 +1,57 @@
+/* style.css */
+
+/* Ảnh sản phẩm và hiệu ứng Zoom khi Hover */
+.product-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    transition: transform 0.3s ease, box-shadow 0.3s;
+    cursor: zoom-in;
+}
+
+.product-img:hover {
+    transform: scale(3.5);
+    z-index: 1000;
+    position: relative;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Các ô nhập liệu ẩn trong bảng (chỉ hiện khung khi click) */
+.edit-input {
+    border: 1px solid transparent;
+    background: transparent;
+    width: 100%;
+    padding: 8px;
+    transition: all 0.2s;
+}
+
+.edit-input:focus {
+    background: #ffffff;
+    border: 1px solid #0d6efd;
+    outline: none;
+    border-radius: 4px;
+    box-shadow: 0 0 8px rgba(13, 110, 253, 0.2);
+}
+
+.price-style {
+    color: #dc3545;
+    font-weight: bold;
+    text-align: center;
+}
+
+.desc-style {
+    font-size: 0.85rem;
+    color: #555;
+    resize: none; /* Tắt nút kéo rộng textarea */
+}
+
+.page-link {
+    cursor: pointer;
+}
+
+.img-edit-input {
+    font-size: 10px;
+    margin-top: 5px;
+}
